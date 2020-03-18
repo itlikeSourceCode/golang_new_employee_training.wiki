@@ -28,7 +28,7 @@
 
 这里我们选择下载go1.14的windows版本作为演示：
 
-![golang_1](./screenshots/golang_1.png)
+![golang_1](screenshots/golang_1.png)
 
 安装Golang非常简单，基本上全部默认即可，如果你想更改安装路径，需要在这一步填写你的安装路径（小提示：安装所有软件时安装路径不能有中文，避免有些软件对中文支持不好）：
 
